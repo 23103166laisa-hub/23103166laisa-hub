@@ -7,6 +7,8 @@
 - 🧪 Fellow Member, Congenxa – Center for Intelligence, Knowledge and Innovation (CIKI) Lab
 - 📍 Dhaka, Bangladesh
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wafial-hasnat-laisa-056aa5366)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1407-5607)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:23103166.laisa@gmail.com)
 
 ---
